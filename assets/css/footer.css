@@ -1,0 +1,42 @@
+footer {
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+  padding: 2rem 1rem;
+  margin-top: 2rem;
+}
+
+footer p {
+  opacity: 0.7;
+  font-size: 0.9rem;
+}
+
+footer .copyright {
+  margin-top: 2px;
+  font-size: 0.8rem;
+}
+
+footer .developer {
+  margin-top: 12px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+footer .developer span {
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  footer {
+    padding: 1.5rem 1rem;
+  }
+
+  footer h2 {
+    font-size: 1.2rem;
+  }
+
+  footer p {
+    font-size: 0.8rem;
+  }
+}

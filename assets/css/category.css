@@ -1,0 +1,249 @@
+.category-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+.category-container .category-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 20px;
+}
+
+.category-container .category-header h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Table Design */
+.category-container .table-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+.category-container .category-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.category-container .category-table th {
+  background-color: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding: 25px;
+  border-bottom: 1px solid var(--border);
+}
+
+.category-container .category-table td {
+  padding: 20px 25px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+.category-container .category-table td:first-child {
+  width: 70%;
+}
+
+.category-container .actions-cell {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* Buttons */
+.category-container .btn {
+  padding: 6px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s ease;
+  white-space: nowrap;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.category-container .btn-add {
+  background: var(--success);
+  color: white;
+}
+
+.category-container .btn-add:hover {
+  background: var(--success-hover);
+}
+
+.category-container .btn-edit {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  color: var(--primary);
+}
+
+.category-container .btn-edit:hover {
+  color: var(--primary-hover);
+}
+
+.category-container .btn-delete {
+  background: #fff5f5;
+  border: 1px solid #dee2e6;
+  color: var(--danger);
+}
+
+.category-container .btn-delete:hover {
+  color: var(--danger-hover);
+}
+
+.category-container .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+/* --- Fixed Form Styling --- */
+.category-container .category-form {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  display: none;
+}
+
+.category-container .form-card-header h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.category-container .form-group {
+  margin-bottom: 20px;
+}
+
+.category-container .form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+/* Modern Textbox */
+.category-container input[type="text"] {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 16px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  background-color: white;
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.category-container input[type="text"]:focus {
+  border-color: var(--primary);
+  background-color: white;
+  box-shadow: var(--shadow);
+}
+
+.category-container .form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.category-container .btn-save {
+  background: var(--primary);
+  color: white;
+}
+
+.category-container .btn-save:hover {
+  background: var(--primary-hover);
+}
+
+.category-container .btn-cancel {
+  background: var(--cancel);
+  color: white;
+}
+
+.category-container .btn-cancel:hover {
+  background: var(--cancel-hover);
+}
+
+@media (max-width: 768px) {
+  .category-container {
+    margin: 20px auto;
+    padding: 0 15px;
+  }
+
+  .category-container .category-header {
+    flex-direction: column; /* Stack title and 'Add' button */
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+  }
+
+  /* Make the table scrollable horizontally to prevent breaking layout */
+  .category-container .table-card {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .category-container .category-table th,
+  .category-container .category-table td {
+    padding: 15px; /* Reduce cell padding */
+    font-size: 14px;
+  }
+
+  .category-container .category-table td:first-child {
+    width: 60%; /* Adjust width for smaller screens */
+  }
+
+  .category-container .actions-cell {
+    gap: 8px; /* Tighter gap between Edit/Delete */
+  }
+
+  .category-container .btn {
+    padding: 6px 16px; /* Smaller buttons */
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-container .category-header h2 {
+    font-size: 22px;
+  }
+
+  /* Adjust the Add Category form to fit small phones */
+  .category-container .category-form {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .category-container .form-actions {
+    flex-direction: column; /* Stack Save/Cancel buttons */
+  }
+
+  .category-container .form-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
